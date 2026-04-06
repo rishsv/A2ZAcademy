@@ -5,36 +5,36 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: 210 40% 98%;
-  --foreground: 222.2 84% 4.9%;
+  --background: 42 100% 98%;
+  --foreground: 222 47% 14%;
 
   --card: 0 0% 100%;
-  --card-foreground: 222.2 84% 4.9%;
+  --card-foreground: 222 47% 14%;
 
   --popover: 0 0% 100%;
-  --popover-foreground: 222.2 84% 4.9%;
+  --popover-foreground: 222 47% 14%;
 
-  /* Soft Pastel blue/purple as primary */
-  --primary: 250 85% 65%;
-  --primary-foreground: 210 40% 98%;
+  /* Playful warm coral for kid-focused branding */
+  --primary: 16 94% 59%;
+  --primary-foreground: 0 0% 100%;
 
-  --secondary: 210 40% 96.1%;
-  --secondary-foreground: 222.2 47.4% 11.2%;
+  --secondary: 195 90% 94%;
+  --secondary-foreground: 212 56% 18%;
 
-  --muted: 210 40% 96.1%;
-  --muted-foreground: 215.4 16.3% 46.9%;
+  --muted: 42 60% 95%;
+  --muted-foreground: 214 18% 42%;
 
-  --accent: 210 40% 96.1%;
-  --accent-foreground: 222.2 47.4% 11.2%;
+  --accent: 279 85% 95%;
+  --accent-foreground: 283 42% 24%;
 
   --destructive: 0 84.2% 60.2%;
   --destructive-foreground: 210 40% 98%;
 
-  --border: 214.3 31.8% 91.4%;
-  --input: 214.3 31.8% 91.4%;
-  --ring: 250 85% 65%;
+  --border: 26 58% 88%;
+  --input: 26 58% 88%;
+  --ring: 16 94% 59%;
 
-  --radius: 1rem; /* Soft rounded corners */
+  --radius: 1.1rem;
 }
 
 .dark {
@@ -107,4 +107,14 @@
 body {
   background-color: var(--color-background);
   color: var(--color-foreground);
+  font-family: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
+  background-image:
+    radial-gradient(circle at 15% 15%, hsl(197 100% 85% / 0.35) 0, transparent 26%),
+    radial-gradient(circle at 82% 12%, hsl(16 100% 78% / 0.3) 0, transparent 22%),
+    radial-gradient(circle at 88% 84%, hsl(282 100% 88% / 0.28) 0, transparent 24%);
+  background-attachment: fixed;
+}
+
+.font-display {
+  font-family: var(--font-baloo), var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
 }

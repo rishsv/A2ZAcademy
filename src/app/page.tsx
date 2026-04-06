@@ -39,15 +39,15 @@ export default function Home() {
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.5 }}
               >
-                <Badge variant="secondary" className="px-4 py-1.5 text-sm mb-6 bg-primary/20 text-primary border-primary/30">
-                  ✨ Accepting Applications for 2027
+                <Badge variant="secondary" className="px-4 py-1.5 text-sm mb-6 bg-primary/15 text-primary border-primary/25">
+                  🌈 Joyful Learning Starts Here
                 </Badge>
                 <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-foreground leading-[1.1]">
-                  Empowering <br />
-                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-600">Future Leaders</span>
+                  Big Smiles, <br />
+                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-orange-500 to-sky-500">Bright Futures</span>
                 </h1>
                 <p className="mt-6 text-xl text-foreground/80 max-w-xl leading-relaxed">
-                  A2Z Academy provides a transformative educational experience that fosters critical thinking, creativity, and character development from Kindergarten through 8th Grade.
+                  We blend play, discovery, and strong academics so children grow with confidence, creativity, and kindness every single day.
                 </p>
               </motion.div>
 
@@ -59,7 +59,7 @@ export default function Home() {
               >
                 <Link href="/admissions">
                   <Button size="lg" className="rounded-full px-8 h-12 shadow-lg shadow-primary/20 gap-2">
-                    Apply Now <ArrowRight size={18} />
+                    Book a Campus Visit <ArrowRight size={18} />
                   </Button>
                 </Link>
                 <Link href="/about">
@@ -81,36 +81,36 @@ export default function Home() {
                   <div className="overflow-hidden rounded-2xl border border-white/40 shadow-lg">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=1400"
-                      alt="Students in classroom"
+                      src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1400"
+                      alt="Children learning with teacher"
                       className="h-56 w-full object-cover"
                     />
                   </div>
 
                   <div className="grid grid-cols-2 gap-4">
                     <div className="rounded-2xl border bg-background/85 p-4 shadow-sm">
-                      <p className="text-xs uppercase tracking-wide text-muted-foreground">Graduation Goal</p>
-                      <p className="mt-2 text-2xl font-bold text-foreground">98%</p>
-                      <p className="mt-1 text-xs text-green-600">+4% improvement</p>
+                      <p className="text-xs uppercase tracking-wide text-muted-foreground">Happy Families</p>
+                      <p className="mt-2 text-2xl font-bold text-foreground">2,500+</p>
+                      <p className="mt-1 text-xs text-green-600">trusted community</p>
                     </div>
                     <div className="rounded-2xl border bg-background/85 p-4 shadow-sm">
-                      <p className="text-xs uppercase tracking-wide text-muted-foreground">Student Clubs</p>
-                      <p className="mt-2 text-2xl font-bold text-foreground">18</p>
-                      <p className="mt-1 text-xs text-primary">Arts, STEM, Sports</p>
+                      <p className="text-xs uppercase tracking-wide text-muted-foreground">Play Zones</p>
+                      <p className="mt-2 text-2xl font-bold text-foreground">12</p>
+                      <p className="mt-1 text-xs text-primary">safe & supervised</p>
                     </div>
                   </div>
                 </div>
               </div>
 
               <div className="absolute -left-10 top-8 w-40 rounded-2xl border bg-background/90 p-3 shadow-xl">
-                <p className="text-xs font-semibold text-muted-foreground">Campus Tour</p>
-                <p className="mt-1 text-sm font-bold">Every Friday</p>
+                <p className="text-xs font-semibold text-muted-foreground">🎨 Activity Day</p>
+                <p className="mt-1 text-sm font-bold">Every Saturday</p>
               </div>
 
               <div className="absolute -right-6 bottom-10 w-44 rounded-2xl border bg-primary p-4 text-primary-foreground shadow-2xl">
-                <p className="text-xs opacity-90">Seats Remaining</p>
-                <p className="mt-1 text-3xl font-extrabold">52</p>
-                <p className="text-xs opacity-90">for upcoming term</p>
+                <p className="text-xs opacity-90">Nursery Seats</p>
+                <p className="mt-1 text-3xl font-extrabold">24</p>
+                <p className="text-xs opacity-90">left this term</p>
               </div>
             </motion.div>
           </div>
@@ -133,12 +133,12 @@ export default function Home() {
       </section>
 
       {/* News & Announcements */}
-      <section className="py-24 bg-muted/30">
+      <section className="py-24 bg-muted/40">
         <div className="container px-4 mx-auto max-w-6xl">
           <div className="flex items-center justify-between mb-12">
             <div>
-              <h2 className="text-3xl font-bold tracking-tight mb-2">Latest Announcements</h2>
-              <p className="text-muted-foreground">Stay updated with what's happening at A2Z Academy</p>
+              <h2 className="text-3xl font-bold tracking-tight mb-2">Parents Corner</h2>
+              <p className="text-muted-foreground">Stories, updates, and events from our little learners</p>
             </div>
             <Button variant="ghost" className="gap-2 hidden md:flex">
               View All <ArrowRight size={16} />
@@ -153,11 +153,11 @@ export default function Home() {
                     <Calendar size={16} />
                     Oct {10 + i}, 2026
                   </div>
-                  <CardTitle className="line-clamp-2">Annual Science Fair & Technology Showcase</CardTitle>
+                  <CardTitle className="line-clamp-2">Fun Learning Week: Art, Music & Storytelling</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <CardDescription className="line-clamp-3 text-base">
-                    Join us for our annual showcase where students demonstrate their innovative projects in robotics, biology, and environmental sciences.
+                    Join our colourful learning week where children explore painting, rhythm games, and interactive storytelling sessions.
                   </CardDescription>
                 </CardContent>
               </Card>
@@ -170,9 +170,9 @@ export default function Home() {
       <section className="py-24 bg-primary text-primary-foreground relative overflow-hidden">
         <div className="container px-4 md:px-6 mx-auto relative z-10">
           <div className="max-w-3xl mx-auto text-center space-y-8">
-            <h2 className="text-4xl md:text-5xl font-bold tracking-tight">Ready to Join Our Community?</h2>
+            <h2 className="text-4xl md:text-5xl font-bold tracking-tight">Ready To Begin Your Child's Joyful Journey?</h2>
             <p className="text-xl opacity-90">
-              Take the first step towards an exceptional education. Applications are now open for the upcoming academic year.
+              Explore a nurturing campus where every child is encouraged to learn, laugh, and shine.
             </p>
             <div className="flex justify-center pt-4">
               <Link href="/admissions">

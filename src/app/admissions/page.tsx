@@ -6,7 +6,8 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
-import { CheckCircle2, ShieldCheck, FileText, User } from "lucide-react"
+import { CheckCircle2, ShieldCheck, FileText, User, PartyPopper, Sparkles } from "lucide-react"
+import { Badge } from "@/components/ui/badge"
 
 export default function AdmissionsPage() {
   const [isSubmitted, setIsSubmitted] = useState(false)
@@ -26,7 +27,7 @@ export default function AdmissionsPage() {
           <div className="flex justify-center">
             <CheckCircle2 size={64} className="text-green-500" />
           </div>
-          <h2 className="text-3xl font-bold">Application Received!</h2>
+          <h2 className="text-3xl font-bold font-display">Application Received!</h2>
           <p className="text-muted-foreground text-lg">
             Thank you for applying to A2Z Academy. Our admissions team will review your application and get back to you within 3-5 business days.
           </p>
@@ -40,20 +41,20 @@ export default function AdmissionsPage() {
     <div className="flex flex-col min-h-screen pt-24 pb-20">
       <div className="container px-4 md:px-6 mx-auto max-w-6xl">
         <div className="text-center space-y-4 mb-16">
-          <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-foreground">Admissions</h1>
+          <Badge variant="secondary" className="bg-primary/10 text-primary">Admissions 2027 Open</Badge>
+          <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-foreground font-display">Join Our Happy Learning Family</h1>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Take the first step towards a brighter future. Apply for the upcoming academic year today.
+            Start your child's journey with a school that values joy, curiosity, and confidence.
           </p>
         </div>
 
         <div className="grid lg:grid-cols-[1fr_400px] gap-12">
-          {/* Main Form Area */}
-          <div className="bg-background rounded-3xl p-8 border shadow-sm">
-            <h2 className="text-2xl font-bold mb-6 flex items-center gap-2"><User className="text-primary"/> Online Application form</h2>
+          <div className="bg-background rounded-3xl p-8 border-2 border-sky-200 shadow-sm">
+            <h2 className="text-2xl font-bold mb-6 flex items-center gap-2 font-display"><User className="text-primary"/> Admissions Application</h2>
             <form onSubmit={handleSubmit} className="space-y-6">
               
               <div className="space-y-4">
-                <h3 className="text-lg font-semibold border-b pb-2">1. Student Information</h3>
+                <h3 className="text-lg font-semibold border-b pb-2">1. Child Information</h3>
                 <div className="grid md:grid-cols-2 gap-4">
                   <div className="space-y-2">
                     <Label htmlFor="firstName">First Name</Label>
@@ -92,7 +93,7 @@ export default function AdmissionsPage() {
               </div>
 
               <div className="space-y-4">
-                <h3 className="text-lg font-semibold border-b pb-2 pt-4">2. Parent/Guardian Information</h3>
+                <h3 className="text-lg font-semibold border-b pb-2 pt-4">2. Parent / Guardian Information</h3>
                 <div className="grid md:grid-cols-2 gap-4">
                   <div className="space-y-2">
                     <Label htmlFor="pFirstName">First Name</Label>
@@ -124,11 +125,10 @@ export default function AdmissionsPage() {
             </form>
           </div>
 
-          {/* Sidebar Area */}
           <div className="space-y-6">
             <div className="bg-primary text-primary-foreground p-8 rounded-3xl shadow-lg relative overflow-hidden">
               <div className="relative z-10 space-y-4">
-                <h3 className="text-2xl font-bold">Important Dates</h3>
+                <h3 className="text-2xl font-bold font-display">Important Dates</h3>
                 <ul className="space-y-4 text-primary-foreground/90 font-medium">
                   <li className="border-b border-primary-foreground/20 pb-3">
                     <span className="block text-sm opacity-80 mb-1">September 1, 2026</span>
@@ -149,8 +149,8 @@ export default function AdmissionsPage() {
               </div>
             </div>
 
-            <div className="bg-muted/50 border p-8 rounded-3xl">
-              <h3 className="text-xl font-bold mb-4">Admissions Process</h3>
+            <div className="bg-background border-2 border-orange-200 p-8 rounded-3xl">
+              <h3 className="text-xl font-bold mb-4 font-display">Admissions Process</h3>
               <ol className="list-decimal pl-5 space-y-3 text-muted-foreground">
                 <li>Submit online application</li>
                 <li>Submit school transcripts</li>
@@ -158,6 +158,19 @@ export default function AdmissionsPage() {
                 <li>Student assessment & interview</li>
                 <li>Enrollment decision</li>
               </ol>
+            </div>
+
+            <div className="bg-background border-2 border-sky-200 p-6 rounded-3xl">
+              <div className="flex items-start gap-3">
+                <PartyPopper className="text-primary" />
+                <div>
+                  <h4 className="font-bold font-display">Why Families Choose Us</h4>
+                  <p className="text-sm text-muted-foreground mt-1">Warm teachers, safe campus, activity-based learning, and regular parent communication.</p>
+                </div>
+              </div>
+              <Button variant="outline" className="w-full mt-4 gap-2">
+                Download Prospectus <Sparkles size={14} />
+              </Button>
             </div>
             
           </div>

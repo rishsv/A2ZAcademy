@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Textarea } from "@/components/ui/textarea"
+import { Badge } from "@/components/ui/badge"
 
 export default function ContactPage() {
   const [isSent, setIsSent] = useState(false)
@@ -21,21 +22,21 @@ export default function ContactPage() {
   }
 
   return (
-    <div className="flex flex-col min-h-screen pt-24 pb-20 bg-muted/10">
+    <div className="flex flex-col min-h-screen pt-24 pb-20">
       <div className="container px-4 md:px-6 mx-auto max-w-6xl">
         <div className="text-center space-y-4 mb-16">
-          <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-foreground">Contact Us</h1>
+          <Badge variant="secondary" className="bg-primary/10 text-primary">Friendly Parent Support</Badge>
+          <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-foreground font-display">Let's Talk About Your Child's Journey</h1>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            We'd love to hear from you. Reach out with any questions, or to schedule a campus tour.
+            Reach out for admissions help, campus visits, fee guidance, or curriculum details.
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-12">
-          {/* Contact Details */}
           <div className="space-y-8">
-            <div className="bg-background border p-8 rounded-3xl shadow-sm space-y-8">
+            <div className="bg-background border-2 border-sky-200 p-8 rounded-3xl shadow-sm space-y-8">
               <div>
-                <h3 className="text-2xl font-bold mb-6">Get in Touch</h3>
+                <h3 className="text-2xl font-bold mb-6 font-display">Get in Touch</h3>
                 <div className="space-y-6">
                   <div className="flex gap-4 items-start">
                     <div className="p-3 bg-primary/10 text-primary rounded-xl shrink-0">
@@ -60,6 +61,16 @@ export default function ContactPage() {
 
                   <div className="flex gap-4 items-start">
                     <div className="p-3 bg-primary/10 text-primary rounded-xl shrink-0">
+                      <Clock size={24} />
+                    </div>
+                    <div>
+                      <h4 className="font-semibold text-lg">Office Hours</h4>
+                      <p className="text-muted-foreground">Saturday: 9am to 1pm (Admissions Desk)</p>
+                    </div>
+                  </div>
+
+                  <div className="flex gap-4 items-start">
+                    <div className="p-3 bg-primary/10 text-primary rounded-xl shrink-0">
                       <Mail size={24} />
                     </div>
                     <div>
@@ -73,15 +84,13 @@ export default function ContactPage() {
             </div>
 
             <div className="h-64 bg-muted rounded-3xl overflow-hidden border">
-              {/* Fallback Map Image */}
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?q=80&w=2074" alt="Map View" className="w-full h-full object-cover opacity-80" />
+              <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=2074" alt="Campus and students" className="w-full h-full object-cover opacity-90" />
             </div>
           </div>
 
-          {/* Contact Form */}
-          <div className="bg-background border rounded-3xl p-8 shadow-sm h-fit">
-            <h3 className="text-2xl font-bold mb-6">Send us a Message</h3>
+          <div className="bg-background border-2 border-orange-200 rounded-3xl p-8 shadow-sm h-fit">
+            <h3 className="text-2xl font-bold mb-6 font-display">Send us a Message</h3>
             
             {isSent ? (
                <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="bg-green-500/10 text-green-700 border border-green-500/20 p-6 rounded-2xl text-center">

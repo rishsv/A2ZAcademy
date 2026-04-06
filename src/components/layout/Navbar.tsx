@@ -20,7 +20,8 @@ export function Navbar() {
   ]
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60 leading-none">
+    <header className="sticky top-0 z-50 w-full border-b bg-background/85 backdrop-blur supports-[backdrop-filter]:bg-background/70 leading-none">
+      <div className="h-1 w-full bg-gradient-to-r from-orange-400 via-pink-400 to-sky-400" />
       <div className="container mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <div className="flex items-center gap-2">
           <Link href="/" className="flex items-center gap-2 font-bold text-xl tracking-tight text-primary hover:opacity-90 transition-opacity">
@@ -48,7 +49,7 @@ export function Navbar() {
 
         <div className="hidden md:flex items-center gap-4">
           <Link href="/login">
-            <Button className="rounded-full shadow-sm shadow-primary/25">Portal Login</Button>
+            <Button className="rounded-full shadow-md shadow-primary/30">Parent & Staff Login</Button>
           </Link>
         </div>
 
@@ -64,7 +65,7 @@ export function Navbar() {
 
       {/* Mobile Navigation */}
       {isMobileMenuOpen && (
-        <div className="md:hidden border-b bg-background/95 backdrop-blur px-4 py-4 space-y-4 shadow-lg absolute w-full left-0 top-16">
+        <div className="md:hidden border-b bg-background/95 backdrop-blur px-4 py-4 space-y-4 shadow-lg absolute w-full left-0 top-[68px]">
           <nav className="flex flex-col space-y-3">
             {navLinks.map((link) => (
               <Link

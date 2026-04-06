@@ -3,7 +3,7 @@ import { ExternalLink, GraduationCap, Mail, MapPin, Phone, UserRound } from "luc
 
 export function Footer() {
   return (
-    <footer className="border-t bg-muted/30">
+    <footer className="border-t bg-gradient-to-b from-orange-50/70 to-background">
       <div className="container mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-4 lg:grid-cols-5">
           <div className="lg:col-span-2 space-y-6">
@@ -14,12 +14,12 @@ export function Footer() {
               A2Z Academy
             </Link>
             <p className="text-sm text-muted-foreground max-w-xs leading-relaxed">
-              Empowering students through innovative education, character development, and a supportive learning environment. Excellence in every step.
+              A happy learning space where every child plays, explores, and grows with confidence.
             </p>
             <div className="flex items-center gap-4 text-sm">
-              <a href="#" className="flex size-8 items-center justify-center rounded-full bg-background border text-muted-foreground hover:text-primary hover:border-primary transition-all">FB</a>
-              <a href="#" className="flex size-8 items-center justify-center rounded-full bg-background border text-muted-foreground hover:text-primary hover:border-primary transition-all">IG</a>
-              <a href="#" className="flex size-8 items-center justify-center rounded-full bg-background border text-muted-foreground hover:text-primary hover:border-primary transition-all">TW</a>
+              <a href="#" className="flex size-9 items-center justify-center rounded-full bg-background border-2 border-orange-200 text-muted-foreground hover:text-primary hover:border-primary transition-all">FB</a>
+              <a href="#" className="flex size-9 items-center justify-center rounded-full bg-background border-2 border-sky-200 text-muted-foreground hover:text-primary hover:border-primary transition-all">IG</a>
+              <a href="#" className="flex size-9 items-center justify-center rounded-full bg-background border-2 border-pink-200 text-muted-foreground hover:text-primary hover:border-primary transition-all">YT</a>
             </div>
           </div>
           

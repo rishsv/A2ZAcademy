@@ -12,13 +12,13 @@ export default function AboutPage() {
           animate={{ opacity: 1, y: 0 }}
           className="text-center max-w-3xl mx-auto space-y-4 mb-20"
         >
-          <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-foreground">About A2Z Academy</h1>
+          <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-foreground">Where Little Minds Grow Big Dreams</h1>
           <p className="text-xl text-muted-foreground">
-            A legacy of excellence, empowering the next generation of thinkers, leaders, and creators since 1995.
+            A warm preschool-inspired environment built around play, safety, and joyful discovery.
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-12 items-center mb-24">
+        <div className="grid md:grid-cols-2 gap-12 items-center mb-24 rounded-3xl border bg-background/80 p-6 md:p-10 shadow-xl">
           <motion.div 
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
@@ -40,12 +40,12 @@ export default function AboutPage() {
             className="relative h-80 md:h-full rounded-2xl overflow-hidden shadow-xl"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=2070" className="absolute inset-0 w-full h-full object-cover" alt="School building" />
+            <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?q=80&w=2070" className="absolute inset-0 w-full h-full object-cover" alt="Children in classroom" />
           </motion.div>
         </div>
 
         <div className="grid md:grid-cols-3 gap-8">
-          <div className="bg-background border p-8 rounded-2xl shadow-sm text-center space-y-4">
+          <div className="bg-background border-2 border-sky-200 p-8 rounded-3xl shadow-sm text-center space-y-4">
             <div className="inline-flex p-4 bg-primary/10 text-primary rounded-full mb-2">
               <Eye size={32} />
             </div>
@@ -53,7 +53,7 @@ export default function AboutPage() {
             <p className="text-muted-foreground">To be the leading global institution that inspires intellectual curiosity and drives positive change in the world.</p>
           </div>
 
-          <div className="bg-primary text-primary-foreground p-8 rounded-2xl shadow-lg text-center space-y-4 transform md:-translate-y-4">
+          <div className="bg-primary text-primary-foreground p-8 rounded-3xl shadow-lg text-center space-y-4 transform md:-translate-y-4">
             <div className="inline-flex p-4 bg-background/20 text-primary-foreground rounded-full mb-2">
               <Target size={32} />
             </div>
@@ -61,7 +61,7 @@ export default function AboutPage() {
             <p className="text-primary-foreground/90">To provide a rigorous, supportive, and inclusive learning environment that empowers students to achieve their highest academic and personal potential.</p>
           </div>
 
-          <div className="bg-background border p-8 rounded-2xl shadow-sm text-center space-y-4">
+          <div className="bg-background border-2 border-orange-200 p-8 rounded-3xl shadow-sm text-center space-y-4">
             <div className="inline-flex p-4 bg-primary/10 text-primary rounded-full mb-2">
               <ShieldCheck size={32} />
             </div>
