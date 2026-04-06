@@ -118,3 +118,58 @@ body {
 .font-display {
   font-family: var(--font-baloo), var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
 }
+
+@keyframes float-slow {
+  0% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(-14px) translateX(8px);
+  }
+  100% {
+    transform: translateY(0px) translateX(0px);
+  }
+}
+
+@keyframes pulse-glow {
+  0% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.75;
+  }
+  100% {
+    opacity: 0.45;
+  }
+}
+
+@keyframes wave-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.bg-kids-mesh {
+  background: linear-gradient(120deg, rgba(255, 199, 112, 0.35), rgba(107, 214, 255, 0.35), rgba(255, 171, 203, 0.3), rgba(190, 168, 255, 0.35));
+  background-size: 300% 300%;
+  animation: wave-shift 16s ease-in-out infinite;
+}
+
+.float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+.pulse-glow {
+  animation: pulse-glow 4s ease-in-out infinite;
+}
+
+.glass-surface {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(10px);
+}

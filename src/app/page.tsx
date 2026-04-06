@@ -22,13 +22,16 @@ export default function Home() {
       <section className="relative overflow-hidden bg-background pt-24 pb-32 lg:pt-36 lg:pb-40">
         {/* Background Image / Overlay */}
         <div className="absolute inset-0 z-0">
-          <div className="absolute inset-0 bg-gradient-to-r from-background via-background/95 to-background/40 z-10" />
+          <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/80 to-background/25 z-10" />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img 
             src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=2070" 
             alt="Students on campus" 
             className="w-full h-full object-cover"
           />
+          <div className="absolute -left-16 top-20 h-44 w-44 rounded-full bg-orange-300/40 blur-2xl float-slow" />
+          <div className="absolute right-10 top-24 h-36 w-36 rounded-full bg-sky-300/35 blur-2xl pulse-glow" />
+          <div className="absolute bottom-10 right-1/3 h-40 w-40 rounded-full bg-pink-300/35 blur-2xl float-slow" />
         </div>
 
         <div className="container px-4 md:px-6 mx-auto relative z-20">
@@ -76,7 +79,7 @@ export default function Home() {
               transition={{ duration: 0.6, delay: 0.15 }}
               className="relative hidden lg:block"
             >
-              <div className="relative ml-auto w-full max-w-[520px] rounded-[2rem] border border-white/30 bg-white/70 p-4 shadow-2xl backdrop-blur-md">
+              <div className="relative ml-auto w-full max-w-[520px] rounded-[2rem] border border-white/40 bg-kids-mesh p-4 shadow-2xl backdrop-blur-md">
                 <div className="grid gap-4">
                   <div className="overflow-hidden rounded-2xl border border-white/40 shadow-lg">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -88,12 +91,12 @@ export default function Home() {
                   </div>
 
                   <div className="grid grid-cols-2 gap-4">
-                    <div className="rounded-2xl border bg-background/85 p-4 shadow-sm">
+                    <div className="rounded-2xl border bg-background/80 p-4 shadow-sm">
                       <p className="text-xs uppercase tracking-wide text-muted-foreground">Happy Families</p>
                       <p className="mt-2 text-2xl font-bold text-foreground">2,500+</p>
                       <p className="mt-1 text-xs text-green-600">trusted community</p>
                     </div>
-                    <div className="rounded-2xl border bg-background/85 p-4 shadow-sm">
+                    <div className="rounded-2xl border bg-background/80 p-4 shadow-sm">
                       <p className="text-xs uppercase tracking-wide text-muted-foreground">Play Zones</p>
                       <p className="mt-2 text-2xl font-bold text-foreground">12</p>
                       <p className="mt-1 text-xs text-primary">safe & supervised</p>
@@ -102,12 +105,12 @@ export default function Home() {
                 </div>
               </div>
 
-              <div className="absolute -left-10 top-8 w-40 rounded-2xl border bg-background/90 p-3 shadow-xl">
+              <div className="absolute -left-10 top-8 w-40 rounded-2xl border bg-background/90 p-3 shadow-xl float-slow">
                 <p className="text-xs font-semibold text-muted-foreground">🎨 Activity Day</p>
                 <p className="mt-1 text-sm font-bold">Every Saturday</p>
               </div>
 
-              <div className="absolute -right-6 bottom-10 w-44 rounded-2xl border bg-primary p-4 text-primary-foreground shadow-2xl">
+              <div className="absolute -right-6 bottom-10 w-44 rounded-2xl border bg-primary p-4 text-primary-foreground shadow-2xl pulse-glow">
                 <p className="text-xs opacity-90">Nursery Seats</p>
                 <p className="mt-1 text-3xl font-extrabold">24</p>
                 <p className="text-xs opacity-90">left this term</p>
@@ -119,7 +122,7 @@ export default function Home() {
 
       {/* Stats Section */}
       <section className="relative z-30 -mt-16 container px-4 mx-auto">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 bg-background border rounded-2xl shadow-xl p-8">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 glass-surface border border-white/60 rounded-3xl shadow-xl p-8">
           {STATS.map((stat, i) => (
             <div key={i} className="flex flex-col items-center text-center space-y-2 p-4">
               <div className="p-3 bg-primary/10 rounded-full text-primary mb-2">
@@ -133,7 +136,7 @@ export default function Home() {
       </section>
 
       {/* News & Announcements */}
-      <section className="py-24 bg-muted/40">
+      <section className="py-24 bg-gradient-to-b from-sky-50/70 via-orange-50/65 to-pink-50/70">
         <div className="container px-4 mx-auto max-w-6xl">
           <div className="flex items-center justify-between mb-12">
             <div>
@@ -183,7 +186,9 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff1a_1px,transparent_1px),linear-gradient(to_bottom,#ffffff1a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_50%,#000_70%,transparent_100%)] pointer-events-none" />
+        <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff22_1px,transparent_1px),linear-gradient(to_bottom,#ffffff22_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_50%,#000_70%,transparent_100%)] pointer-events-none" />
+        <div className="absolute -left-16 top-10 size-52 rounded-full bg-white/20 blur-2xl float-slow" />
+        <div className="absolute right-12 bottom-8 size-40 rounded-full bg-orange-200/30 blur-2xl pulse-glow" />
       </section>
     </div>
   )
